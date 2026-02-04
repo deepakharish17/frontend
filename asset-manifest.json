@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/A2Z_Cart/static/css/main.0018737c.css",
+    "main.js": "/A2Z_Cart/static/js/main.fd5f3115.js",
+    "index.html": "/A2Z_Cart/index.html",
+    "main.0018737c.css.map": "/A2Z_Cart/static/css/main.0018737c.css.map",
+    "main.fd5f3115.js.map": "/A2Z_Cart/static/js/main.fd5f3115.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0018737c.css",
+    "static/js/main.fd5f3115.js"
+  ]
+}
